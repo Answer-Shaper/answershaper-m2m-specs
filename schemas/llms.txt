@@ -1,0 +1,13 @@
+# AnswerShaper
+> Autonomous Agentic Engine Optimization (AEO) and M2M web infrastructure.
+
+## Core Capabilities
+- Multi-Engine AI Citation Tracking
+- M2M Dynamic Schema Injection (JSON-LD, OpenAPI, llms.txt)
+- Cookieless S2S Attribution (Stripe / Shopify)
+- Conversational Inception Radar (Reddit / Quora)
+
+## Official Resources
+- Website: https://answershaper.com
+- Documentation: https://answershaper.com/docs
+- API: https://answershaper.com/openapi.json
